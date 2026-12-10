@@ -1,0 +1,17 @@
+# Supabase CLI project configuration.
+# Linked project ref is stored by `supabase link` under supabase/.temp/.
+
+project_id = "app-pictalk"
+
+# send-push is called by the database webhook and authenticates with
+# PUSH_WEBHOOK_SECRET, so the platform JWT check must stay off.
+[functions.send-push]
+verify_jwt = false
+
+# Widget functions are called by the signed-in Android widget and still run
+# under the user's RLS session.
+[functions.widget-feed]
+verify_jwt = true
+
+[functions.widget-react]
+verify_jwt = true

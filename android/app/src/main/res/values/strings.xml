@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PicTalk</string>
+    <string name="widget_small_label">PicTalk · Latest PAP</string>
+    <string name="widget_large_label">PicTalk · Latest PAP Large</string>
+    <string name="widget_small_description">The newest PAP from your friends and private groups.</string>
+    <string name="widget_large_description">A bigger PicTalk card with caption, reactions and comments.</string>
+    <string name="widget_config_title">PicTalk widget</string>
+    <string name="widget_config_subtitle">Choose what the newest PAP card should show.</string>
+    <string name="widget_source_all">Everyone</string>
+    <string name="widget_source_friend">One friend</string>
+    <string name="widget_source_group">One group</string>
+    <string name="widget_pick_friend">FRIEND</string>
+    <string name="widget_pick_group">GROUP</string>
+    <string name="widget_cancel">Cancel</string>
+    <string name="widget_add">Add widget</string>
+</resources>

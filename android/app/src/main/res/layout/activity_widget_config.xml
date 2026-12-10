@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/widget_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:text="@string/widget_config_title"
+            android:textColor="@color/widget_text_primary"
+            android:textSize="21sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/widget_config_subtitle"
+            android:textColor="@color/widget_text_muted"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.12"
+            android:text="SOURCE"
+            android:textColor="@color/widget_text_muted"
+            android:textSize="9sp" />
+
+        <RadioGroup
+            android:id="@+id/config_source_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/config_source_all"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/widget_lime"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="@string/widget_source_all"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="14sp" />
+
+            <RadioButton
+                android:id="@+id/config_source_friend"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/widget_lime"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="@string/widget_source_friend"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="14sp" />
+
+            <RadioButton
+                android:id="@+id/config_source_group_radio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/widget_lime"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="@string/widget_source_group"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="14sp" />
+        </RadioGroup>
+
+        <LinearLayout
+            android:id="@+id/config_friend_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.12"
+                android:text="@string/widget_pick_friend"
+                android:textColor="@color/widget_text_muted"
+                android:textSize="9sp" />
+
+            <Spinner
+                android:id="@+id/config_friend_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp"
+                android:spinnerMode="dialog" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/config_group_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.12"
+                android:text="@string/widget_pick_group"
+                android:textColor="@color/widget_text_muted"
+                android:textSize="9sp" />
+
+            <Spinner
+                android:id="@+id/config_group_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp"
+                android:spinnerMode="dialog" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/config_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:lineSpacingExtra="2dp"
+            android:text="The widget refreshes automatically."
+            android:textColor="@color/widget_text_muted"
+            android:textSize="10.5sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/config_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@android:color/transparent"
+                android:text="@string/widget_cancel"
+                android:textColor="@color/widget_text_muted" />
+
+            <Button
+                android:id="@+id/config_save"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:backgroundTint="@color/widget_lime"
+                android:text="@string/widget_add"
+                android:textColor="@color/widget_on_lime" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
